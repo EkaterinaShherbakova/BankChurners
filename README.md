@@ -5,8 +5,6 @@
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Bpg31UiEMsruwgT3grCaIMmyrq9p7W5d?usp=sharing)
 
-🔗 **[Ссылка на код в Google Colab](https://colab.research.google.com/drive/1Bpg31UiEMsruwgT3grCaIMmyrq9p7W5d?usp=sharing)**
-
 ## Цели проекта
 Понять, как характеристики клиентов (возраст, профессия, образование) и история взаимодействия с банком влияют на согласие открыть депозит. Сформулировать рекомендации для отдела маркетинга.
 
