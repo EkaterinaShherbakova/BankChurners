@@ -4,6 +4,7 @@
 Учебный проект по анализу данных банковского маркетинга. Датасет содержит информацию о телефонных кампаниях португальского банка. Цель кампаний — предложить клиентам открыть срочный депозит. 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1Bpg31UiEMsruwgT3grCaIMmyrq9p7W5d?usp=sharing)
+
 🔗 **[Ссылка на код в Google Colab](https://colab.research.google.com/drive/1Bpg31UiEMsruwgT3grCaIMmyrq9p7W5d?usp=sharing)**
 
 ## Цели проекта
